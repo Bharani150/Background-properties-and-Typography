@@ -1,0 +1,22 @@
+h2{
+    color: blue;
+    text-align: center;
+    text-decoration: underline;
+}
+h3{
+    color: red;
+    text-align: right;
+}
+h4{
+   color:green ;
+   text-align: left; 
+}
+ p{
+    color: blue;
+    text-transform: uppercase;
+    /* text-indent: 40px; */
+    text-shadow: 5px 6px 10px red ;
+    /* letter-spacing: 40px; */
+    /* word-spacing: 40px; */
+    line-height: 40px;
+ }
